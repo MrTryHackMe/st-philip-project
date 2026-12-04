@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Home of quality men's wear">
+    <title>ST. PHILIP ENTERPRISE</title>
+    <link rel="icon" type="img/png" href="philip.jpg">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <header class="site-header">
+        <div class="container.nav">
+            <a href="home.html" class="logo-link">
+                <img src="philip.jpg" alt="ST. Philip Enterprise Logo" class="site-logo">
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html" aria-current="Shop">Shop</a>
+                <a href=#about>About</a>
+                
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open Cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                                <div class="hero-text">
+                                <h1>Apparell which won't break your bank.</h1>
+                <p class="lead">Discover our latest collection of quality men's wear at affordable prices.</p>
+                <div class="hero-actions">
+                <a href="shop.html" class="btn">Shop the collection</a>
+                <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+                </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                <div class=""></div>
+                <div class="blob b2"></div>
+                <div class="blob b3"></div>
+                </div>
+                </div>
+                </section>
+              
+                <section class="section" id="featured">
+                <div class="container">
+                <div class="section-head">
+                <h2>Bestsellers</h2>
+                <a href="shop.html" class="link">View all →</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+                </div>
+                </section>
+                <section class="section section-alt">
+                <div class="container">
+                <div class="section-head">
+                <h2>Shop by room</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+             </div>
+             </section>
+                    <section class="section" id="about">
+                    <div class="container about">
+                    <h2>About us</h2>
+                    <p>Located right in the heart of Makola Market, ST. Philip Enterprise is your go-to destination for quality, stylish menswear.
+                         Whether you are dressing for the office, a special occasion, or everyday comfort, we offer a curated selection of sharp shirts and durable, well-crafted shoes designed to keep you looking your best without breaking the bank.
+                          Visit us at Makola today for dependable style and great value.</p>
+                    </div>
+                    </section>
+                    </main>
+                    <footer class="site-footer">
+                    <div class="container">
+                    <p>&copy; <span id="year"></span> ST. Philip Enterprise. All rights reserved.
+                    </p>
+                    </div>
+                    </footer>
+                    
+
+        </section>
+        </main>
+        <!-- Cart drawer -->
+        <div class="overlay" data-cart-close></div>
+        <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping
+        cart">
+        <div class="cart-head">
+        <h2>Your cart</h2>
+        <button class="icon-btn" data-cart-close aria-label="Close
+        cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+        <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+        <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+        </aside>
+        <script src="product.js"></script>
+                    <script src="home.js"></script>
+                   
+                    
+
+</body>
+</html>

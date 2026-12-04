@@ -1,0 +1,6 @@
+{
+  "name": "ST. Philip Enterprise",
+  "description": "Home of quality men's wear in Makola Market — sharp zip-collar polos and handcrafted dress shoes at dependable prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
